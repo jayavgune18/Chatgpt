@@ -150,8 +150,15 @@ cd Frontend && npm run lint && npm run build
 
 ## Production Deployment
 
-Deploy the frontend and backend as separate services.
+The repository includes a [`render.yaml`](/render.yaml) Blueprint for deploying the
+backend and frontend as separate Render services.
 
-- Set `VITE_API_BASE_URL` in the frontend build to the backend API URL, including `/api` (for example, `https://api.example.com/api`). If omitted, the frontend uses `/api` on the same origin.
-- Set `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `NODE_ENV=production`, `PORT`, and `CORS_ORIGIN` on the backend.
-- Set `CORS_ORIGIN` to the exact deployed frontend origin. Multiple origins are supported as a comma-separated list.
+1. Create a new Render Blueprint and select this repository.
+2. Set the `MONGODB_URI` and `GEMINI_API_KEY` secret values in the Render dashboard.
+3. Keep `CORS_ORIGIN` set to the exact frontend origin, or update it if your static
+   service uses a custom domain.
+4. Update `VITE_API_BASE_URL` if the backend service uses a custom domain.
+
+The backend is available at `https://sigmagpt-api.onrender.com` and the frontend at
+`https://sigmagpt.onrender.com` by default. The frontend build includes the `/api`
+suffix in `VITE_API_BASE_URL`.
