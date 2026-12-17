@@ -20,7 +20,7 @@ services:
       - key: GEMINI_MODEL
         value: gemini-3.5-flash-lite
       - key: CORS_ORIGIN
-        value: https://sigmagpt.onrender.com
+        value: https://chatgpt-frontend-wo4w.onrender.com
 
   - type: web
     name: sigmagpt
