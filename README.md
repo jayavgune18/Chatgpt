@@ -1,4 +1,4 @@
-# AI Chat Assistant
+# SigmaGPT
 
 A full-stack AI chat application built with React, Vite, Express, MongoDB, and the Google Gemini API. SigmaGPT supports JWT user authentication, per-user conversation persistence, real-time Server-Sent Events (SSE) response streaming, conversation search/rename/delete, and hardened backend security.
 
