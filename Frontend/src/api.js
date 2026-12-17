@@ -1,4 +1,5 @@
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8080/api";
+const configuredApiBase = import.meta.env.VITE_API_BASE_URL?.trim();
+const API_BASE_URL = (configuredApiBase || "/api").replace(/\/+$/, "");
 
 const TOKEN_KEY = "sigmagpt_token";
 const USER_KEY = "sigmagpt_user";

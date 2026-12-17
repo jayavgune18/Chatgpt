@@ -22,6 +22,10 @@ export const createApp = ({
     const app = express();
     const { corsOrigins } = getEnv();
 
+    if (getEnv().nodeEnv === "production") {
+        app.set("trust proxy", 1);
+    }
+
     app.disable("x-powered-by");
     app.use(helmet());
     app.use(

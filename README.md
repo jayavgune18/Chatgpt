@@ -1,6 +1,6 @@
 # SigmaGPT
 
-A full-stack AI chat application built with React, Vite, Express, MongoDB, and the Google Gemini API. SigmaGPT supports JWT user authentication, per-user conversation persistence, real-time Server-Sent Events (SSE) response streaming, conversation search/rename/delete, and hardened backend security.
+SigmaGPT is a full-stack AI chat application built with React, Vite, Express, MongoDB, and the Google Gemini API. It provides JWT-based authentication, per-user conversation history, real-time Server-Sent Events (SSE) streaming, conversation search and management, and hardened backend security.
 
 ## Features
 
@@ -14,11 +14,11 @@ A full-stack AI chat application built with React, Vite, Express, MongoDB, and t
 
 | Sign In | Create Account |
 |:---:|:---:|
-| <img src="Frontend/public/images/Login.png" alt="SigmaGPT sign-in screen" width="420"> | <img src="Frontend/public/images/Register.png" alt="SigmaGPT account creation screen" width="420"> |
+| ![SigmaGPT sign-in screen](Frontend/public/images/Login.png) | ![SigmaGPT account creation screen](Frontend/public/images/Register.png) |
 
 | Empty Dashboard | Active Conversation |
 |:---:|:---:|
-| <img src="Frontend/public/images/Dashboard.png" alt="SigmaGPT empty dashboard" width="420"> | <img src="Frontend/public/images/Dashboard-Working.png" alt="SigmaGPT conversation in progress" width="420"> |
+| ![SigmaGPT empty dashboard](Frontend/public/images/Dashboard.png) | ![SigmaGPT active conversation](Frontend/public/images/Dashboard-Working.png) |
 
 ## Tech Stack
 
@@ -147,3 +147,11 @@ cd Backend && npm test
 # Frontend lint & production build
 cd Frontend && npm run lint && npm run build
 ```
+
+## Production Deployment
+
+Deploy the frontend and backend as separate services.
+
+- Set `VITE_API_BASE_URL` in the frontend build to the backend API URL, including `/api` (for example, `https://api.example.com/api`). If omitted, the frontend uses `/api` on the same origin.
+- Set `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `NODE_ENV=production`, `PORT`, and `CORS_ORIGIN` on the backend.
+- Set `CORS_ORIGIN` to the exact deployed frontend origin. Multiple origins are supported as a comma-separated list.

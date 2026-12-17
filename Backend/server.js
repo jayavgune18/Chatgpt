@@ -19,7 +19,7 @@ const startServer = async () => {
     }
 
     const app = createApp();
-    app.listen(env.port, () => {
+    app.listen(env.port, "0.0.0.0", () => {
         console.log(`Server running on port ${env.port}`);
     });
 };
