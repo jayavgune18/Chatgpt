@@ -30,7 +30,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_BASE_URL
-        value: https://sigmagpt-api.onrender.com/api
+        value: https://chatgpt-backend-o1k6.onrender.com/api
     routes:
       - type: rewrite
         source: /*

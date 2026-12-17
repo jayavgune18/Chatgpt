@@ -159,6 +159,5 @@ backend and frontend as separate Render services.
    service uses a custom domain.
 4. Update `VITE_API_BASE_URL` if the backend service uses a custom domain.
 
-The backend is available at `https://sigmagpt-api.onrender.com` and the frontend at
-`https://sigmagpt.onrender.com` by default. The frontend build includes the `/api`
-suffix in `VITE_API_BASE_URL`.
+The backend API is configured as `https://chatgpt-backend-o1k6.onrender.com/api`.
+The frontend build includes the `/api` suffix in `VITE_API_BASE_URL`.
