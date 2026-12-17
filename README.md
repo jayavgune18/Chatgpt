@@ -2,6 +2,8 @@
 
 SigmaGPT is a full-stack AI chat application built with React, Vite, Express, MongoDB, and the Google Gemini API. It provides JWT-based authentication, per-user conversation history, real-time Server-Sent Events (SSE) streaming, conversation search and management, and hardened backend security.
 
+**Live Demo:** [chatgpt-frontend-wo4w.onrender.com](https://chatgpt-frontend-wo4w.onrender.com)
+
 ## Features
 
 - **JWT Authentication**: Register, sign in, and maintain isolated per-user conversation history with bcrypt password hashing and Bearer JWT verification.
